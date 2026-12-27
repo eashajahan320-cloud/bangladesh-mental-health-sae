@@ -1,0 +1,9 @@
+"quantity","pct"
+"P(anxiety | depression)",48.2774037167449
+"P(depression | anxiety)",55.6511324139243
+"Neither",93.5630087763605
+"Depression only",2.40435802486959
+"Anxiety only",1.7884271575546
+"Both",2.24420604121533
+"Weighted odds ratio depression-anxiety",48.8311005932942
+"Phi (tetrachoric not used)",0.499269464275736

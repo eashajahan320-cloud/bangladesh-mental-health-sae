@@ -1,0 +1,42 @@
+variable,description
+district_pcode,OCHA district P-code
+district,District name
+division,Division name
+women_sampled,Currently married women aged 15-49 years in the analytic sample (unweighted)
+clusters_sampled,Survey clusters in the district
+dep_direct_pct,"Direct survey-weighted prevalence of depressive symptoms (PHQ-9 >= 10), %"
+dep_direct_se_pct,"Linearized standard error of the direct estimate, percentage points"
+dep_model_pct,"Joint-model prevalence of depressive symptoms (PHQ-9 >= 10), % (posterior median)"
+dep_model_lo95,"Lower limit of the 95% credible interval, %"
+dep_model_hi95,"Upper limit of the 95% credible interval, %"
+dep_model_cv_pct,"Coefficient of variation of the model estimate (posterior SD / posterior median), %"
+dep_p_above_national,Posterior probability that the district prevalence exceeds the national prevalence
+dep_class,"likely higher (P > 0.8), uncertain (0.2 to 0.8) or likely lower (P < 0.2)"
+anx_direct_pct,"Direct survey-weighted prevalence of anxiety symptoms (GAD-7 >= 10), %"
+anx_direct_se_pct,"Linearized standard error of the direct estimate, percentage points"
+anx_model_pct,"Joint-model prevalence of anxiety symptoms (GAD-7 >= 10), % (posterior median)"
+anx_model_lo95,"Lower limit of the 95% credible interval, %"
+anx_model_hi95,"Upper limit of the 95% credible interval, %"
+anx_model_cv_pct,"Coefficient of variation of the model estimate (posterior SD / posterior median), %"
+anx_p_above_national,Posterior probability that the district prevalence exceeds the national prevalence
+anx_class,"likely higher (P > 0.8), uncertain (0.2 to 0.8) or likely lower (P < 0.2)"
+cad_direct_pct,"Direct survey-weighted prevalence of co-occurring anxiety and depression (both), %"
+cad_direct_se_pct,"Linearized standard error of the direct estimate, percentage points"
+cad_model_pct,"Joint-model prevalence of co-occurring anxiety and depression (both), % (posterior median)"
+cad_model_lo95,"Lower limit of the 95% credible interval, %"
+cad_model_hi95,"Upper limit of the 95% credible interval, %"
+cad_model_cv_pct,"Coefficient of variation of the model estimate (posterior SD / posterior median), %"
+cad_p_above_national,Posterior probability that the district prevalence exceeds the national prevalence
+cad_class,"likely higher (P > 0.8), uncertain (0.2 to 0.8) or likely lower (P < 0.2)"
+cad_women_est,"Estimated number of women with co-occurring anxiety and depression (posterior median, rounded to 100). District medians do not add up to the national total, which was computed draw by draw (816,000; 95% CrI 716,000-929,000)"
+cad_women_lo95,Lower limit of the 95% credible interval for cad_women_est
+cad_women_hi95,Upper limit of the 95% credible interval for cad_women_est
+target_population_women,Estimated number of currently married women aged 15-49 years (census counts adjusted with the BDHS 2022 household roster)
+shared_component,"Shared district effect from the joint model, log-odds (posterior median)"
+dep_specific_component,"Depression-specific district effect, log-odds (posterior median)"
+anx_specific_component,"Anxiety-specific district effect, log-odds (posterior median)"
+poverty_rate_upper_line_pct,"Poverty headcount rate at the upper poverty line, % (Poverty Map of Bangladesh 2022)"
+female_literacy_pct,"Female literacy rate, age 7+, % (Census 2022)"
+mean_household_size,Mean household size (Census 2022)
+female_neet_15_24_pct,"Women aged 15-24 not in education, employment or training, % (Census 2022)"
+urban_population_pct,"Urban population share, % (Census 2022)"

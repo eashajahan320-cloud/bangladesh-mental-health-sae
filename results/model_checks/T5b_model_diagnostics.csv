@@ -1,0 +1,4 @@
+"outcome","n","events","max_gvif_adj","worst_var","auc_weighted","AL_F","AL_p"
+"dep",18917,910,1.38,"educ",0.635,0.393,0.939
+"anx",18917,772,1.36,"educ",0.655,2.141,0.024
+"cadi",18917,437,1.33,"educ",0.67,1.38,0.193
